@@ -12,6 +12,8 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 
 # Dataset location
 DATA_PATH = BASE_DIR / "data" / "raw" / "BankChurners.csv"
+PROCESSED_DIR = BASE_DIR / "data" / "processed"
+MODEL_DIR = BASE_DIR / "models"
 
 
 # 1. Load dataset
