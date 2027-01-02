@@ -1,6 +1,19 @@
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Environment
 .env
 venv/
 .venv/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Dataset and processed data
+data/raw/
+data/processed/
+
+# Trained models
+models/*.keras
+models/*.pkl
