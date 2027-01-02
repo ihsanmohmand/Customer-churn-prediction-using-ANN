@@ -1,14 +1,8 @@
-
 import pandas as pd
 from tensorflow import keras
-import joblib
 
 # Reuse project paths
-from src.preprocessing import BASE_DIR, PROCESSED_DIR
-
-
-# Model location
-MODEL_DIR = BASE_DIR / "models"
+from src.preprocessing import PROCESSED_DIR, MODEL_DIR
 
 
 # 1. Load test data
@@ -20,7 +14,7 @@ def load_test_data():
     return X_test, y_test
 
 
-# 2. Load trained model
+# 2. Load trained ANN model
 def load_trained_model():
 
     model = keras.models.load_model(
